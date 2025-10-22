@@ -523,6 +523,7 @@ main section.view7 .card .bottom button i {
   main section.view7 {
     padding: 1rem 1rem;
     flex-direction: row;
+    max-width: 1800px;
   }
   main section.view7 .card {
     width: 100%;
