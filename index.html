@@ -3,210 +3,196 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
-    <title>ALVY</title>
+    <title>ALVY — Editorial Luxury & Fashion Creative Agency</title>
+    <meta name="description" content="ALVY is an award-winning editorial luxury & modern fashion creative agency specializing in brand strategy, digital experiences, visual identity, and high-impact campaigns." />
+
+    <!-- External Fonts & Icon Sets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- Subtle Grain Noise Texture Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Master Reusable Floating Glass Navigation Header -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html" class="logo" aria-label="ALVY Home">
+          <span class="logo-mark">✦</span> ALVY
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <span class="studio-status" title="Current Local Studio Time">
+            <span class="dot"></span>
+            <span id="studio-clock">PARIS // 14:42 LIVE</span>
+          </span>
+          <a href="contact.html" class="nav-btn magnetic-btn">Get In Touch ↗</a>
+          <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <i class="ri-menu-3-line"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Fullscreen Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="index.html" class="mobile-drawer-link active">Home</a>
+      <a href="work.html" class="mobile-drawer-link">Work</a>
+      <a href="about.html" class="mobile-drawer-link">About</a>
+      <a href="team.html" class="mobile-drawer-link">Team</a>
+      <a href="contact.html" class="mobile-drawer-link">Contact</a>
+      <a href="contact.html" class="nav-btn magnetic-btn" style="margin-top: 1rem;">Get In Touch ↗</a>
+    </div>
+
+    <!-- Main Content Area -->
     <main>
-      <section class="view1">
-        <div class="top">
-          <!-- <img src="./uidesigner.jpg" alt="" />
-            -->
-          <img
-            src="https://i.pinimg.com/736x/8e/bb/b9/8ebbb9f838867ebdd04689515742ddda.jpg"
-            alt=""
-          />
-        </div>
+      <!-- Hero / Studio Showcase Grid Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-bento">
+            <!-- Left: High-Impact Editorial Media Card -->
+            <div class="bento-card hero-media-card reveal">
+              <div class="media-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop"
+                  alt="High fashion editorial model campaign preview"
+                  loading="eager"
+                />
+                <div class="media-badge">
+                  <span class="mono-tag">// STUDIO 2026</span>
+                </div>
+                <div class="media-caption">
+                  <span>A/W Editorial Campaign</span>
+                  <span class="mono-tag">PARIS // NY</span>
+                </div>
+              </div>
+            </div>
 
-        <div class="bottom">
-          <p>STUDIO</p>
-          <div class="text">
-            <h1>How We Help Fashion Brands Stand Out</h1>
-            <p>
-              We help fashion brands stand out with our expertise in branding,
-              marketing, and creative solutions that captivate audiences and
-              differentiate brands.
-            </p>
-            <button>OUR STORY</button>
+            <!-- Right: Studio Manifesto & Story -->
+            <div class="bento-card hero-content-card reveal delay-1">
+              <div class="hero-manifesto">
+                <span class="mono-tag">// STUDIO</span>
+                <h1>HOW WE HELP FASHION BRANDS STAND OUT</h1>
+                <p class="hero-description">
+                  We bridge high-fashion aesthetics with cutting-edge digital craft. 
+                  Our agency delivers brand strategy, art direction, and immersive web experiences that captivate modern audiences and position fashion houses at the pinnacle of luxury.
+                </p>
+              </div>
+
+              <div>
+                <a href="about.html" class="nav-btn magnetic-btn">
+                  <span>Our Story ↗</span>
+                </a>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-      <section class="view2">
-        <div class="top">
-          <div class="element">
-            <small
-              >clients
-              <h2>120+</h2>
-            </small>
-          </div>
-          <div class="element">
-            <small
-              >projects
-              <h2>400+</h2>
-            </small>
-          </div>
-        </div>
-        <div class="bottom">
-          <div class="element">
-            <small
-              >happy clinets
-              <h2>100%</h2>
-            </small>
-          </div>
-          <div class="element">
-            <small
-              >follower
-              <h2>200k</h2>
-            </small>
+
+          <!-- Metric Ticker Bar -->
+          <div class="counter-grid reveal delay-2">
+            <div class="counter-item">
+              <span class="counter-number" data-target="120" data-suffix="+">0</span>
+              <span class="counter-label">// Global Clients</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="400" data-suffix="+">0</span>
+              <span class="counter-label">// Completed Projects</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="99.8" data-suffix="%">0</span>
+              <span class="counter-label">// Client Satisfaction</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" data-target="2.4" data-suffix="M">0</span>
+              <span class="counter-label">// Digital Reach</span>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="view3">
-        <div class="top">
-          <img
-            src="https://i.pinimg.com/736x/e3/01/5d/e3015d6402b34ae8eb05572c02a462ac.jpg"
-            alt=""
-          />
-        </div>
-        <div class="bottom">
-          <p>Our Philosophy</p>
-          <div class="text">
-            <h1>Putting Our Clients' Success First</h1>
-            <div class="paragraphs">
-              <p>
-                At our agency, we firmly believe in putting our clients' success
-                first. We are dedicated to understanding their unique goals,
-                challenges, and vision, and we tailor our services to meet their
-                specific needs. Our
-              </p>
-              <p>
-                collaborative approach ensures that our clients receive
-                personalized attention, exceptional service, and measurable
-                results, fostering long-term partnerships built on trust and
-                mutual success.
-              </p>
+      <!-- Philosophy & Vision Section Preview -->
+      <section class="editorial-section">
+        <div class="container">
+          <div class="editorial-bento reveal">
+            <div class="editorial-content">
+              <span class="mono-tag">// OUR PHILOSOPHY</span>
+              <h2 class="section-heading">PUTTING OUR CLIENTS' SUCCESS FIRST</h2>
+              <div class="two-col-paragraph">
+                <p class="editorial-paragraph">
+                  At ALVY, we firmly believe in placing our clients’ unique vision at the center of every design decision. We tailor bespoke creative strategies to elevate brand equity and deliver measurable distinction.
+                </p>
+                <p class="editorial-paragraph">
+                  Our collaborative process fosters enduring partnerships rooted in transparency, innovation, and unmatched aesthetic precision for international runway and digital brands.
+                </p>
+              </div>
+            </div>
+
+            <div class="editorial-media">
+              <img
+                src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop"
+                alt="Luxury fashion model portrait"
+                loading="lazy"
+              />
             </div>
           </div>
         </div>
       </section>
-      <section class="view4">
-        <div class="top">
-          <img
-            src="https://i.pinimg.com/736x/b9/0c/28/b90c2842ba26209bb2bd24516eef1ce4.jpg"
-            alt=""
-          />
-        </div>
-        <div class="bottom">
-          <p>Our Vision</p>
-          <div class="text">
-            <h1>Setting the Standard for Excellence</h1>
-            <div class="paragraphs">
-              <p>
-                We are committed to setting the standard for excellence in
-                everything we do. With a relentless pursuit of quality,
-                innovation, and results, we strive to exceed expectations and
-                deliver
-              </p>
-              <p>
-                exceptional outcomes for our clients. Our team of industry
-                experts, combined with our unwavering dedication to excellence,
-                positions us as a leader in the fashion agency landscape.
-              </p>
+
+      <!-- Global High-Impact Contact Footer Banner -->
+      <section class="contact-footer-section">
+        <div class="container">
+          <div class="contact-card-banner reveal">
+            <div class="contact-banner-content">
+              <div class="contact-banner-text">
+                <span class="mono-tag">// CONTACT & COLLABORATIONS</span>
+                <h2>LET'S MAKE YOUR FASHION BRAND SHINE</h2>
+              </div>
+              <div>
+                <a href="contact.html" class="contact-btn-large magnetic-btn">
+                  <span>GET IN TOUCH</span>
+                  <i class="ri-arrow-right-up-line"></i>
+                </a>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
-      <div class="heading">
-        <h1>OUR TEAM</h1>
-      </div>
-      <section class="view5">
-        <!-- card1 -->
-        <div class="card">
-          <div class="top">
-            <div class="icon">
-              <i class="ri-twitter-line"></i>
+
+          <footer class="sub-footer">
+            <div class="footer-left">
+              <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
+              <p>PARIS // MILAN // NEW YORK</p>
             </div>
-            <div class="icon">
-              <i class="ri-instagram-line"></i>
+
+            <ul class="footer-links">
+              <li><a href="about.html">About</a></li>
+              <li><a href="work.html">Work</a></li>
+              <li><a href="team.html">Team</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div>
+              <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
+                <span>BACK TO TOP</span>
+                <i class="ri-arrow-up-line"></i>
+              </button>
             </div>
-            <div class="icon">
-              <i class="ri-behance-line"></i>
-            </div>
-          </div>
-          <div class="bottom">
-            <p>Ares mccoy</p>
-            <p>Marketing</p>
-          </div>
-        </div>
-        <div class="card card2">
-          <div class="top">
-            <div class="icon">
-              <i class="ri-twitter-line"></i>
-            </div>
-            <div class="icon">
-              <i class="ri-instagram-line"></i>
-            </div>
-            <div class="icon">
-              <i class="ri-behance-line"></i>
-            </div>
-          </div>
-          <div class="bottom">
-            <p>Athy coop</p>
-            <p>Branding</p>
-          </div>
-        </div>
-        <div class="card card3">
-          <div class="top">
-            <div class="icon">
-              <i class="ri-twitter-line"></i>
-            </div>
-            <div class="icon">
-              <i class="ri-instagram-line"></i>
-            </div>
-            <div class="icon">
-              <i class="ri-behance-line"></i>
-            </div>
-          </div>
-          <div class="bottom">
-            <p>chris hemishtan</p>
-            <p>video</p>
-          </div>
-        </div>
-      </section>
-      <section class="view6">
-        <div class="top">
-          <img
-            src="./team.jpg"
-            alt=""
-          />
-        </div>
-        <div class="bottom">
-          <p>Join Our TEam</p>
-          <div class="text">
-            <h1>Want to shape the future of Fashion?</h1>
-          </div>
-        </div>
-      </section>
-      <section class="view7">
-        <div class="card">
-          <div class="top">
-            <p>CONTACT</p>
-            <h1>Let's make your fashion brand shine</h1>
-          </div>
-          <div class="bottom">
-            <button>
-              <p>Get in Touch</p>
-              <i class="ri-arrow-right-up-line"></i>
-            </button>
-          </div>
+          </footer>
         </div>
       </section>
     </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/counters.js"></script>
   </body>
 </html>
-

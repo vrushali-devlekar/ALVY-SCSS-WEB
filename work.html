@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selected Works [2024–2026] — ALVY Creative Studio</title>
+    <meta name="description" content="Explore selected fashion portfolio case studies, brand identity campaigns, editorial lookbooks, and 3D motion experiences by ALVY." />
+
+    <!-- External Fonts & Icon Sets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Tactile Grain Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Master Reusable Floating Glass Navigation Header -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html" class="logo" aria-label="ALVY Home">
+          <span class="logo-mark">✦</span> ALVY
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html" class="active">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <span class="studio-status" title="Current Local Studio Time">
+            <span class="dot"></span>
+            <span id="studio-clock">PARIS // 14:42 LIVE</span>
+          </span>
+          <a href="contact.html" class="nav-btn magnetic-btn">Get In Touch ↗</a>
+          <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <i class="ri-menu-3-line"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Fullscreen Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <a href="index.html" class="mobile-drawer-link">Home</a>
+      <a href="work.html" class="mobile-drawer-link active">Work</a>
+      <a href="about.html" class="mobile-drawer-link">About</a>
+      <a href="team.html" class="mobile-drawer-link">Team</a>
+      <a href="contact.html" class="mobile-drawer-link">Contact</a>
+      <a href="contact.html" class="nav-btn magnetic-btn" style="margin-top: 1rem;">Get In Touch ↗</a>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+      <!-- Header Section -->
+      <section class="page-header-section">
+        <div class="container">
+          <span class="mono-tag">// PORTFOLIO SHOWCASE</span>
+          <h1 class="page-title">SELECTED WORKS [2024–2026]</h1>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section class="portfolio-section" style="padding-bottom: 4rem;">
+        <div class="container">
+          <!-- Category Filter Bar -->
+          <div class="filter-bar reveal">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="brand">Brand Identity</button>
+            <button class="filter-btn" data-filter="editorial">Editorial Campaigns</button>
+            <button class="filter-btn" data-filter="motion">3D & Motion</button>
+          </div>
+
+          <!-- Asymmetric Masonry Portfolio Grid -->
+          <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="portfolio-card reveal" data-category="editorial">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=1000&auto=format&fit=crop"
+                  alt="Maison Noir Paris A/W Campaign"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>Maison Noir Paris</h3>
+                  <p>// EDITORIAL CAMPAIGN & ART DIRECTION</p>
+                </div>
+                <span class="portfolio-year">2026</span>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="portfolio-card reveal delay-1" data-category="brand">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop"
+                  alt="Solene Haute Couture Brand Identity"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>Solene Couture</h3>
+                  <p>// BRAND ARCHITECTURE & VISUAL IDENTITY</p>
+                </div>
+                <span class="portfolio-year">2025</span>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="portfolio-card reveal" data-category="motion">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop"
+                  alt="Aether 3D Digital Runway Experience"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>Aether Digital Runway</h3>
+                  <p>// 3D MOTION & VIRTUAL SPACE DESIGN</p>
+                </div>
+                <span class="portfolio-year">2025</span>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="portfolio-card reveal delay-1" data-category="editorial">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1000&auto=format&fit=crop"
+                  alt="Vogue Italia Monochrome Issue"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>Vogue Italia Issue</h3>
+                  <p>// FASHION EDITORIAL & PHOTOGRAPHY</p>
+                </div>
+                <span class="portfolio-year">2025</span>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="portfolio-card reveal" data-category="brand">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1000&auto=format&fit=crop"
+                  alt="KOTO Tokyo Brand Identity"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>KOTO Atelier Tokyo</h3>
+                  <p>// BRAND STRATEGY & E-COMMERCE WEB</p>
+                </div>
+                <span class="portfolio-year">2024</span>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="portfolio-card reveal delay-1" data-category="motion">
+              <div class="portfolio-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1000&auto=format&fit=crop"
+                  alt="Lumiere 3D Hologram Exhibition"
+                  loading="lazy"
+                />
+                <div class="portfolio-overlay"></div>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <h3>Lumière Exhibition</h3>
+                  <p>// INTERACTIVE WEBGL & 3D SHADERS</p>
+                </div>
+                <span class="portfolio-year">2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Global High-Impact Contact Footer Banner -->
+      <section class="contact-footer-section">
+        <div class="container">
+          <div class="contact-card-banner reveal">
+            <div class="contact-banner-content">
+              <div class="contact-banner-text">
+                <span class="mono-tag">// START A COLLABORATION</span>
+                <h2>LET'S MAKE YOUR FASHION BRAND SHINE</h2>
+              </div>
+              <div>
+                <a href="contact.html" class="contact-btn-large magnetic-btn">
+                  <span>GET IN TOUCH</span>
+                  <i class="ri-arrow-right-up-line"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sub-footer">
+            <div class="footer-left">
+              <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
+              <p>PARIS // MILAN // NEW YORK</p>
+            </div>
+
+            <ul class="footer-links">
+              <li><a href="about.html">About</a></li>
+              <li><a href="work.html">Work</a></li>
+              <li><a href="team.html">Team</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div>
+              <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
+                <span>BACK TO TOP</span>
+                <i class="ri-arrow-up-line"></i>
+              </button>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/work-filter.js"></script>
+  </body>
+</html>

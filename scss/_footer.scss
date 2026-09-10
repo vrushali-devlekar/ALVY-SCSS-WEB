@@ -1,0 +1,140 @@
+/* ==========================================================================
+   ALVY SCSS Partials: Reusable High-Impact Footer
+   ========================================================================== */
+
+.contact-footer-section {
+  padding: 4rem 0 2rem 0;
+}
+
+.contact-card-banner {
+  background: $accent-canary;
+  color: $text-dark;
+  border-radius: $radius-lg;
+  padding: 4rem clamp(2rem, 5vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(229, 192, 94, 0.2);
+}
+
+.contact-banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.contact-banner-text {
+  max-width: 750px;
+}
+
+.contact-banner-text .mono-tag {
+  color: $text-dark;
+  font-weight: 800;
+}
+
+.contact-banner-text .mono-tag::before {
+  background-color: $text-dark;
+}
+
+.contact-banner-text h2 {
+  font-family: $font-heading;
+  font-size: $font-size-cta;
+  font-weight: 800;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  color: $text-dark;
+  margin-top: 0.8rem;
+}
+
+.contact-btn-large {
+  text-decoration: none;
+  background: $text-dark;
+  color: $text-white;
+  font-family: $font-heading;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 1.2rem 2.5rem;
+  border-radius: $radius-pill;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: all $transition-smooth;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.contact-btn-large:hover {
+  background: $text-white;
+  color: $text-dark;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.sub-footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid $border-glass;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  color: $text-muted;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.footer-links a {
+  color: $text-muted;
+  text-decoration: none;
+  transition: color $transition-fast;
+}
+
+.footer-links a:hover {
+  color: $accent-gold;
+}
+
+.back-to-top-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid $border-glass;
+  color: $text-white;
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: $radius-pill;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all $transition-smooth;
+}
+
+.back-to-top-btn:hover {
+  background: $accent-gold;
+  color: $text-dark;
+  border-color: $accent-gold;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .sub-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,129 @@
+/* ==========================================================================
+   ALVY Fashion Creative Studio - Master SCSS Entry Point (Calibrated Typography)
+   ========================================================================== */
+
+/* 1. SCSS Partials */
+@import "./variables";
+@import "./navbar";
+@import "./footer";
+@import "./components";
+
+/* 2. Global Resets & Layout Base */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: $bg-obsidian;
+  color: $text-white;
+  font-family: $font-body;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: $bg-obsidian;
+  position: relative;
+}
+
+/* Noise Texture Overlay */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Typography Scale Calibrations */
+.mono-tag {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $accent-gold;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mono-tag::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: $accent-gold;
+  border-radius: 50%;
+}
+
+.section-heading {
+  font-family: $font-heading;
+  font-size: $font-size-section;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: $text-white;
+}
+
+.page-title {
+  font-family: $font-heading;
+  font-size: $font-size-page-title;
+  font-weight: 800;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  color: $text-white;
+  margin-top: 0.6rem;
+}
+
+/* Body Copy Paragraph Styling */
+p, .hero-description, .editorial-paragraph {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: $text-muted;
+  font-weight: 300;
+}
+
+/* Container Constraint: 1280px max-width with fluid padding */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+main {
+  padding-top: 7.5rem;
+}
+
+.page-header-section {
+  padding: 2.5rem 0 3rem 0;
+}
+
+/* Motion Reveal Classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s $transition-slow, transform 0.7s $transition-slow;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }

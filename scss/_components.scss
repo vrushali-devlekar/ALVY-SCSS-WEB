@@ -1,0 +1,249 @@
+/* ==========================================================================
+   ALVY SCSS Partials: Reusable UI Components & Form Elements
+   ========================================================================== */
+
+/* Filter Bar Pills */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid $border-glass;
+  color: $text-muted;
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: $radius-pill;
+  cursor: pointer;
+  transition: all $transition-smooth;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: $accent-gold;
+  color: $text-dark;
+  border-color: $accent-gold;
+  box-shadow: 0 6px 18px rgba(229, 195, 120, 0.25);
+}
+
+/* Portfolio Masonry Cards */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.portfolio-card {
+  position: relative;
+  background: $bg-card;
+  border: 1px solid $border-glass;
+  border-radius: $radius-md;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform $transition-smooth, border-color $transition-smooth;
+}
+
+.portfolio-card:hover {
+  border-color: $border-glass-bright;
+  transform: translateY(-4px);
+}
+
+.portfolio-image-wrapper {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  position: relative;
+}
+
+.portfolio-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s var(--transition-smooth);
+}
+
+.portfolio-card:hover .portfolio-image-wrapper img {
+  transform: scale(1.06);
+}
+
+.portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(11, 11, 12, 0.9) 100%);
+  opacity: 0.8;
+  transition: opacity $transition-smooth;
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 0.95;
+}
+
+.portfolio-info {
+  padding: 1.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.portfolio-meta h3 {
+  font-family: $font-heading;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $text-white;
+}
+
+.portfolio-meta p {
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  color: $accent-gold;
+  margin-top: 0.4rem;
+  text-transform: uppercase;
+}
+
+.portfolio-year {
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  color: $text-dim;
+  border: 1px solid $border-glass;
+  padding: 0.3rem 0.7rem;
+  border-radius: $radius-pill;
+}
+
+/* Contact Inquiry Form Controls */
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.form-label {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  color: $text-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.form-input,
+.form-textarea {
+  background: $bg-obsidian-subtle;
+  border: 1px solid $border-glass;
+  border-radius: $radius-sm;
+  padding: 1rem 1.2rem;
+  color: $text-white;
+  font-family: $font-body;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color $transition-fast, box-shadow $transition-fast;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: $accent-gold;
+  box-shadow: 0 0 12px rgba(229, 195, 120, 0.2);
+}
+
+.service-chips {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.chip-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid $border-glass;
+  color: $text-white;
+  padding: 0.6rem 1.2rem;
+  border-radius: $radius-pill;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all $transition-fast;
+  user-select: none;
+}
+
+.chip-btn:hover,
+.chip-btn.selected {
+  background: $accent-gold;
+  color: $text-dark;
+  border-color: $accent-gold;
+}
+
+/* Job Role Cards on team.html */
+.jobs-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 2.5rem;
+}
+
+.job-card {
+  background: $bg-card;
+  border: 1px solid $border-glass;
+  border-radius: $radius-md;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  transition: border-color $transition-smooth, transform $transition-smooth;
+}
+
+.job-card:hover {
+  border-color: $border-gold;
+  transform: translateX(6px);
+}
+
+.job-info h3 {
+  font-family: $font-heading;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: $text-white;
+}
+
+.job-info p {
+  color: $text-muted;
+  font-size: 0.95rem;
+  margin-top: 0.4rem;
+}
+
+.job-tags {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.job-tag {
+  font-family: $font-mono;
+  font-size: 0.7rem;
+  color: $accent-gold;
+  background: rgba(229, 195, 120, 0.08);
+  border: 1px solid rgba(229, 195, 120, 0.2);
+  padding: 0.2rem 0.6rem;
+  border-radius: $radius-pill;
+}
+
+@media (max-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+  .job-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

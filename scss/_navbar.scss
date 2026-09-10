@@ -1,0 +1,220 @@
+/* ==========================================================================
+   ALVY SCSS Partials: Reusable Master Navbar & Mobile Drawer
+   ========================================================================== */
+
+.site-header {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 3rem);
+  max-width: 1400px;
+  z-index: 1000;
+  transition: all $transition-smooth;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.6rem;
+  background: $bg-glass;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid $border-glass;
+  border-radius: $radius-pill;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transition: all $transition-smooth;
+}
+
+.site-header.scrolled .navbar {
+  padding: 0.6rem 1.4rem;
+  background: $bg-glass-heavy;
+  border-color: $border-glass-bright;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: $text-white;
+  font-family: $font-heading;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.logo-mark {
+  color: $accent-gold;
+  font-size: 1.1rem;
+  display: inline-block;
+  transition: transform $transition-smooth;
+}
+
+.logo:hover .logo-mark {
+  transform: rotate(90deg) scale(1.2);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: $text-muted;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  position: relative;
+  padding: 0.2rem 0;
+  transition: color $transition-fast;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: $accent-gold;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform $transition-smooth;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: $text-white;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.studio-status {
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  color: $text-muted;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid $border-glass;
+  padding: 0.4rem 0.8rem;
+  border-radius: $radius-pill;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #10b981;
+  animation: pulseDot 2s infinite;
+}
+
+@keyframes pulseDot {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.2); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.nav-btn {
+  text-decoration: none;
+  font-family: $font-body;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: $text-white;
+  background: transparent;
+  border: 1px solid $border-gold;
+  padding: 0.55rem 1.3rem;
+  border-radius: $radius-pill;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all $transition-smooth;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  background-color: $accent-gold;
+  color: $text-dark;
+  border-color: $accent-gold;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(229, 195, 120, 0.3);
+}
+
+.mobile-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: $text-white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(11, 11, 12, 0.96);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity $transition-smooth;
+}
+
+.mobile-drawer.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-drawer-link {
+  font-family: $font-heading;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: $text-white;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color $transition-fast;
+}
+
+.mobile-drawer-link:hover,
+.mobile-drawer-link.active {
+  color: $accent-gold;
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .studio-status {
+    display: none;
+  }
+  .mobile-toggle {
+    display: block;
+  }
+}

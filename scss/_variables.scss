@@ -1,0 +1,49 @@
+/* ==========================================================================
+   ALVY SCSS Partials: Variables & Design Tokens (Calibrated Typography Scale)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap');
+
+/* Color Palette */
+$bg-obsidian: #0b0b0c;
+$bg-obsidian-subtle: #111114;
+$bg-card: #16161a;
+$bg-card-hover: #1c1c22;
+$bg-glass: rgba(17, 17, 20, 0.75);
+$bg-glass-heavy: rgba(11, 11, 12, 0.88);
+
+$accent-gold: #e5c378;
+$accent-gold-bright: #f5d78e;
+$accent-canary: #e5c05e;
+$accent-canary-hover: #d8b350;
+
+$text-white: #f4f2ed;
+$text-muted: rgba(244, 242, 237, 0.7);
+$text-dim: rgba(244, 242, 237, 0.45);
+$text-dark: #0b0b0c;
+
+$border-glass: rgba(255, 255, 255, 0.08);
+$border-glass-bright: rgba(255, 255, 255, 0.18);
+$border-gold: rgba(229, 195, 120, 0.35);
+
+/* Typography */
+$font-heading: 'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-mono: 'Space Mono', monospace;
+
+/* Calibrated Heading Scale Tokens */
+$font-size-hero: clamp(2rem, 3.5vw + 1rem, 3.75rem);
+$font-size-section: clamp(1.6rem, 2.4vw + 0.8rem, 2.6rem);
+$font-size-cta: clamp(1.85rem, 3.2vw + 0.9rem, 3.5rem);
+$font-size-page-title: clamp(2.2rem, 3.8vw + 1rem, 4rem);
+
+/* Border Radii */
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
+$radius-pill: 9999px;
+
+/* Transitions */
+$transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+$transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+$transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
