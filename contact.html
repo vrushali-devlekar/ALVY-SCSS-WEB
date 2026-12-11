@@ -3,26 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact & Inquiries — ALVY Creative Studio</title>
-    <meta name="description" content="Start a project with ALVY. Send project inquiries, select agency services, or reach out to our studio coordinates in Paris, Milan, and New York." />
-
-    <!-- External Fonts & Icon Sets -->
+    <title>ALVY — Contact &amp; Studio Inquiries</title>
+    <meta name="description" content="Connect with ALVY Paris & New York studios for fashion brand strategy, campaigns, and digital flagship inquiries." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
-    
-    <!-- Custom Style Sheet -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
-    <!-- Tactile Grain Overlay -->
+  <body class="home-architectural">
     <div class="noise-overlay" aria-hidden="true"></div>
 
-    <!-- Master Reusable Floating Glass Navigation Header -->
     <header class="site-header">
       <nav class="navbar" aria-label="Main Navigation">
         <a href="index.html" class="logo" aria-label="ALVY Home">
-          <span class="logo-mark">✦</span> ALVY
+          ALVY
         </a>
 
         <ul class="nav-links">
@@ -34,10 +28,6 @@
         </ul>
 
         <div class="nav-actions">
-          <span class="studio-status" title="Current Local Studio Time">
-            <span class="dot"></span>
-            <span id="studio-clock">PARIS // 14:42 LIVE</span>
-          </span>
           <a href="contact.html" class="nav-btn magnetic-btn">Get In Touch ↗</a>
           <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
             <i class="ri-menu-3-line"></i>
@@ -46,7 +36,6 @@
       </nav>
     </header>
 
-    <!-- Mobile Fullscreen Drawer Navigation -->
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
       <a href="index.html" class="mobile-drawer-link">Home</a>
       <a href="work.html" class="mobile-drawer-link">Work</a>
@@ -56,122 +45,165 @@
       <a href="contact.html" class="nav-btn magnetic-btn" style="margin-top: 1rem;">Get In Touch ↗</a>
     </div>
 
-    <!-- Main Content Area -->
-    <main>
-      <!-- Page Header -->
-      <section class="page-header-section">
-        <div class="container">
-          <span class="mono-tag">// INQUIRIES & COLLABORATIONS</span>
-          <h1 class="page-title">LET'S MAKE YOUR FASHION BRAND SHINE</h1>
+    <main class="arch-main">
+      <!-- Architectural Page Header -->
+      <section class="arch-page-head">
+        <div class="arch-cell reveal">
+          <span class="arch-micro-tag">/INQUIRIES</span>
+          <h2 style="margin-top: 0.5rem;">24/7<br />STUDIO</h2>
+        </div>
+        <div class="arch-cell reveal delay-1">
+          <h1>LET'S MAKE YOUR FASHION BRAND SHINE</h1>
+        </div>
+        <div class="arch-cell reveal delay-2">
+          <span class="arch-micro-tag">/RESPONSE</span>
+          <p style="margin-top: 0.5rem; font-size: 0.9rem;">Within 24 Hours</p>
         </div>
       </section>
 
-      <!-- Contact Split Grid Section -->
-      <section class="contact-section" style="padding-bottom: 4rem;">
-        <div class="container">
-          <div class="contact-layout">
-            <!-- Left Side: Studio Coordinates & Direct Info -->
-            <div class="contact-info-card reveal">
-              <div class="contact-block">
-                <h4>// DIRECT INQUIRIES</h4>
-                <p>hello@alvy-studio.com</p>
-                <p>+33 (0)1 42 68 55 00</p>
-              </div>
-
-              <div class="contact-block">
-                <h4>// PARIS STUDIO COORDINATES</h4>
-                <p>14 Rue du Faubourg Saint-Honoré<br />75008 Paris, France</p>
-              </div>
-
-              <div class="contact-block">
-                <h4>// NEW YORK HEADQUARTERS</h4>
-                <p>450 W 14th St, Meatpacking District<br />New York, NY 10014</p>
-              </div>
-
-              <div class="contact-block">
-                <h4>// WORKING HOURS</h4>
-                <p>Mon — Fri: 09:00 — 19:00 CET</p>
-              </div>
+      <!-- Architectural Split Contact Grid -->
+      <section class="arch-section-dark">
+        <div class="arch-grid-3 arch-contact-split">
+          <!-- Left Dark Coordinates Cell -->
+          <div class="arch-cell reveal" style="display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem;">
+            <div>
+              <span class="arch-micro-tag">/DIRECT INQUIRIES</span>
+              <p style="margin-top: 0.6rem; color: #f4f2ed;">hello@alvy-studio.com</p>
+              <p style="color: rgba(244,242,237,0.7);">+33 (0)1 42 68 55 00</p>
             </div>
 
-            <!-- Right Side: Editorial Project Inquiry Form -->
-            <div class="contact-form-card reveal delay-1">
-              <form class="inquiry-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! ALVY team will get back to you within 24 hours.');">
-                <!-- Service Selector Chips -->
-                <div class="form-group">
-                  <label class="form-label">// SELECT REQUIRED SERVICES</label>
-                  <div class="service-chips">
-                    <button type="button" class="chip-btn selected">Branding & Strategy</button>
-                    <button type="button" class="chip-btn">Campaign Production</button>
-                    <button type="button" class="chip-btn">Web & Digital Experience</button>
-                    <button type="button" class="chip-btn">3D Motion & WebGL</button>
-                  </div>
-                </div>
+            <div>
+              <span class="arch-micro-tag">/PARIS ATELIER</span>
+              <p style="margin-top: 0.6rem; color: rgba(244,242,237,0.8);">14 Rue du Faubourg Saint-Honoré<br />75008 Paris, France</p>
+            </div>
 
-                <!-- Input Fields -->
+            <div>
+              <span class="arch-micro-tag">/NEW YORK HQ</span>
+              <p style="margin-top: 0.6rem; color: rgba(244,242,237,0.8);">450 W 14th St, Meatpacking District<br />New York, NY 10014</p>
+            </div>
+
+            <div>
+              <span class="arch-micro-tag">/HOURS</span>
+              <p style="margin-top: 0.6rem; color: rgba(244,242,237,0.8);">Mon — Fri: 09:00 — 19:00 CET</p>
+            </div>
+          </div>
+
+          <!-- Right Inquiry Form Cell -->
+          <div class="arch-cell reveal delay-1" style="border-right: none;">
+            <form class="inquiry-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! ALVY team will get back to you within 24 hours.');">
+              <div class="form-group">
+                <label class="form-label">// SELECT REQUIRED SERVICES</label>
+                <div class="service-chips">
+                  <button type="button" class="chip-btn selected">Branding &amp; Strategy</button>
+                  <button type="button" class="chip-btn">Campaign Production</button>
+                  <button type="button" class="chip-btn">Web &amp; Digital Flagship</button>
+                  <button type="button" class="chip-btn">3D Motion &amp; WebGL</button>
+                </div>
+              </div>
+
+              <div class="arch-dark-grid-2" style="gap: 1.5rem; border: none;">
                 <div class="form-group">
                   <label class="form-label" for="user-name">// YOUR FULL NAME</label>
                   <input type="text" id="user-name" class="form-input" placeholder="e.g. Helena Vance" required />
                 </div>
-
                 <div class="form-group">
                   <label class="form-label" for="user-email">// EMAIL ADDRESS</label>
                   <input type="email" id="user-email" class="form-input" placeholder="e.g. helena@fashionhouse.com" required />
                 </div>
+              </div>
 
-                <div class="form-group">
-                  <label class="form-label" for="brand-name">// BRAND OR COMPANY NAME</label>
-                  <input type="text" id="brand-name" class="form-input" placeholder="e.g. Maison Noir Paris" required />
-                </div>
+              <div class="form-group">
+                <label class="form-label" for="brand-name">// BRAND OR MAISON NAME</label>
+                <input type="text" id="brand-name" class="form-input" placeholder="e.g. Maison Noir Paris" required />
+              </div>
 
-                <div class="form-group">
-                  <label class="form-label" for="project-details">// PROJECT DETAILS & TIMELINE</label>
-                  <textarea id="project-details" class="form-textarea" rows="5" placeholder="Describe your brand vision, target timeline, and budget parameters..." required></textarea>
-                </div>
+              <div class="form-group">
+                <label class="form-label" for="project-details">// PROJECT DETAILS &amp; TIMELINE</label>
+                <textarea id="project-details" class="form-textarea" rows="4" placeholder="Describe your brand vision, target season, and timeline..." required></textarea>
+              </div>
 
-                <!-- Submit Button -->
-                <div>
-                  <button type="submit" class="contact-btn-large magnetic-btn" style="width: 100%; justify-content: center;">
-                    <span>SUBMIT PROJECT INQUIRY ↗</span>
-                  </button>
-                </div>
-              </form>
-            </div>
+              <div>
+                <button type="submit" class="arch-coral-pill" style="border: none; cursor: pointer; padding: 0.85rem 1.75rem; font-size: 0.8rem;">
+                  <span>SUBMIT PROJECT INQUIRY</span>
+                  <span class="dot"></span>
+                </button>
+              </div>
+            </form>
           </div>
         </div>
       </section>
 
-      <!-- Global High-Impact Contact Footer Banner -->
-      <section class="contact-footer-section">
-        <div class="container">
-          <footer class="sub-footer" style="margin-top: 0; border-top: none;">
-            <div class="footer-left">
-              <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
-              <p>PARIS // MILAN // NEW YORK</p>
-            </div>
+      <!-- ARCHITECTURAL MULTI-COLUMN FOOTER -->
+      <footer class="arch-footer">
+        <div class="arch-footer-grid">
+          <div class="arch-footer-cell arch-footer-brand">
+            <a href="index.html" class="logo" style="font-size: 1.6rem;">
+              ALVY
+            </a>
+            <p>
+              Editorial luxury &amp; modern digital craft for fashion houses, maisons, and visionary brands worldwide.
+            </p>
+            <span class="arch-micro-tag">EST. 2020 // PARIS • MILAN • NY</span>
+          </div>
 
-            <ul class="footer-links">
-              <li><a href="about.html">About</a></li>
-              <li><a href="work.html">Work</a></li>
-              <li><a href="team.html">Team</a></li>
+          <div class="arch-footer-cell">
+            <span class="arch-micro-tag">/NAVIGATION</span>
+            <ul class="arch-footer-nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="work.html">Selected Works</a></li>
+              <li><a href="about.html">Philosophy</a></li>
+              <li><a href="team.html">The Collective</a></li>
               <li><a href="contact.html">Contact</a></li>
             </ul>
+          </div>
 
-            <div>
-              <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
-                <span>BACK TO TOP</span>
-                <i class="ri-arrow-up-line"></i>
-              </button>
+          <div class="arch-footer-cell">
+            <span class="arch-micro-tag">/STUDIOS</span>
+            <div class="arch-footer-studios">
+              <div>
+                <strong>Paris</strong>
+                <span>14 Rue du Faubourg Saint-Honoré</span>
+              </div>
+              <div>
+                <strong>New York</strong>
+                <span>450 W 14th St, Meatpacking</span>
+              </div>
+              <div>
+                <strong>Milan</strong>
+                <span>Via Brera 28, 20121</span>
+              </div>
             </div>
-          </footer>
+          </div>
+
+          <div class="arch-footer-cell arch-footer-cta">
+            <span class="arch-micro-tag">/NEW PROJECT</span>
+            <h4>Have a season or flagship in mind?</h4>
+            <a href="mailto:hello@alvy-studio.com" class="arch-footer-mail">hello@alvy-studio.com</a>
+            <a href="contact.html" class="arch-coral-pill" style="align-self: flex-start;">
+              <span>GET IN TOUCH</span>
+              <span class="dot"></span>
+            </a>
+          </div>
         </div>
-      </section>
+
+        <div class="arch-footer-bottom">
+          <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
+          <div class="arch-footer-socials">
+            <a href="contact.html" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="contact.html" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="contact.html" aria-label="Twitter X"><i class="ri-twitter-x-line"></i></a>
+            <a href="contact.html" aria-label="Behance"><i class="ri-behance-line"></i></a>
+          </div>
+          <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
+            <span>BACK TO TOP</span>
+            <i class="ri-arrow-up-line"></i>
+          </button>
+        </div>
+      </footer>
     </main>
 
-    <!-- JavaScript Files -->
     <script src="js/main.js"></script>
     <script>
-      // Interactive chip selector toggle
       document.querySelectorAll('.chip-btn').forEach(chip => {
         chip.addEventListener('click', () => {
           chip.classList.toggle('selected');

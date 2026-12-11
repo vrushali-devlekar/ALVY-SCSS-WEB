@@ -10,11 +10,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
-    
+
     <!-- Custom Style Sheet -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="home-architectural">
     <!-- Subtle Grain Noise Texture Overlay -->
     <div class="noise-overlay" aria-hidden="true"></div>
 
@@ -22,7 +22,7 @@
     <header class="site-header">
       <nav class="navbar" aria-label="Main Navigation">
         <a href="index.html" class="logo" aria-label="ALVY Home">
-          <span class="logo-mark">✦</span> ALVY
+          ALVY
         </a>
 
         <ul class="nav-links">
@@ -34,10 +34,6 @@
         </ul>
 
         <div class="nav-actions">
-          <span class="studio-status" title="Current Local Studio Time">
-            <span class="dot"></span>
-            <span id="studio-clock">PARIS // 14:42 LIVE</span>
-          </span>
           <a href="contact.html" class="nav-btn magnetic-btn">Get In Touch ↗</a>
           <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
             <i class="ri-menu-3-line"></i>
@@ -56,143 +52,557 @@
       <a href="contact.html" class="nav-btn magnetic-btn" style="margin-top: 1rem;">Get In Touch ↗</a>
     </div>
 
-    <!-- Main Content Area -->
-    <main>
-      <!-- Hero / Studio Showcase Grid Section -->
-      <section class="hero-section">
-        <div class="container">
-          <div class="hero-bento">
-            <!-- Left: High-Impact Editorial Media Card -->
-            <div class="bento-card hero-media-card reveal">
-              <div class="media-wrapper">
-                <img
-                  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop"
-                  alt="High fashion editorial model campaign preview"
-                  loading="eager"
-                />
-                <div class="media-badge">
-                  <span class="mono-tag">// STUDIO 2026</span>
+    <main class="arch-main">
+      <!-- SECTION 1: HERO ARCHITECTURAL BENTO -->
+      <section class="arch-hero">
+        <div class="arch-hero-grid">
+          <!-- Left + Center Hero Visual Stage -->
+          <div class="arch-hero-stage">
+            <img
+              class="arch-hero-bg"
+              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1400&auto=format&fit=crop"
+              alt="High fashion editorial campaign"
+              loading="eager"
+            />
+            <div class="arch-hero-scrim"></div>
+
+            <!-- Vertical Left Brand Strip -->
+            <div class="arch-vertical-brand" aria-hidden="true">
+              <span>ALVY STUDIO</span>
+            </div>
+
+            <!-- Center Dark Glass Circle Focal Point -->
+            <div class="arch-hero-orb reveal">
+              <svg class="arch-orb-path" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <path d="M 40 210 C 90 155, 160 240, 210 175 C 245 130, 220 95, 275 110" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" stroke-dasharray="4 4" />
+                <circle cx="40" cy="210" r="3" fill="rgba(255,255,255,0.65)" />
+                <circle cx="275" cy="110" r="3" fill="rgba(255,255,255,0.65)" />
+              </svg>
+              <p class="arch-orb-subtitle">
+                Crafting iconic digital flagships &amp;<br />
+                editorial worlds for luxury fashion
+              </p>
+              <a href="work.html" class="arch-pill-btn">
+                <span>Services</span>
+                <span class="arch-pill-icon"><i class="ri-arrow-right-up-line"></i></span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Light Panel -->
+          <aside class="arch-hero-rail">
+            <div class="arch-rail-top">
+              <div class="arch-rail-item">
+                <span class="arch-rail-icon"><i class="ri-sparkling-2-fill"></i></span>
+                <div>
+                  <h3>BRANDING</h3>
+                  <p>Maison &amp; Couture Identity</p>
                 </div>
-                <div class="media-caption">
-                  <span>A/W Editorial Campaign</span>
-                  <span class="mono-tag">PARIS // NY</span>
-                </div>
               </div>
-            </div>
-
-            <!-- Right: Studio Manifesto & Story -->
-            <div class="bento-card hero-content-card reveal delay-1">
-              <div class="hero-manifesto">
-                <span class="mono-tag">// STUDIO</span>
-                <h1>HOW WE HELP FASHION BRANDS STAND OUT</h1>
-                <p class="hero-description">
-                  We bridge high-fashion aesthetics with cutting-edge digital craft. 
-                  Our agency delivers brand strategy, art direction, and immersive web experiences that captivate modern audiences and position fashion houses at the pinnacle of luxury.
-                </p>
-              </div>
-
-              <div>
-                <a href="about.html" class="nav-btn magnetic-btn">
-                  <span>Our Story ↗</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Metric Ticker Bar -->
-          <div class="counter-grid reveal delay-2">
-            <div class="counter-item">
-              <span class="counter-number" data-target="120" data-suffix="+">0</span>
-              <span class="counter-label">// Global Clients</span>
-            </div>
-            <div class="counter-item">
-              <span class="counter-number" data-target="400" data-suffix="+">0</span>
-              <span class="counter-label">// Completed Projects</span>
-            </div>
-            <div class="counter-item">
-              <span class="counter-number" data-target="99.8" data-suffix="%">0</span>
-              <span class="counter-label">// Client Satisfaction</span>
-            </div>
-            <div class="counter-item">
-              <span class="counter-number" data-target="2.4" data-suffix="M">0</span>
-              <span class="counter-label">// Digital Reach</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Philosophy & Vision Section Preview -->
-      <section class="editorial-section">
-        <div class="container">
-          <div class="editorial-bento reveal">
-            <div class="editorial-content">
-              <span class="mono-tag">// OUR PHILOSOPHY</span>
-              <h2 class="section-heading">PUTTING OUR CLIENTS' SUCCESS FIRST</h2>
-              <div class="two-col-paragraph">
-                <p class="editorial-paragraph">
-                  At ALVY, we firmly believe in placing our clients’ unique vision at the center of every design decision. We tailor bespoke creative strategies to elevate brand equity and deliver measurable distinction.
-                </p>
-                <p class="editorial-paragraph">
-                  Our collaborative process fosters enduring partnerships rooted in transparency, innovation, and unmatched aesthetic precision for international runway and digital brands.
-                </p>
-              </div>
-            </div>
-
-            <div class="editorial-media">
-              <img
-                src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop"
-                alt="Luxury fashion model portrait"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Global High-Impact Contact Footer Banner -->
-      <section class="contact-footer-section">
-        <div class="container">
-          <div class="contact-card-banner reveal">
-            <div class="contact-banner-content">
-              <div class="contact-banner-text">
-                <span class="mono-tag">// CONTACT & COLLABORATIONS</span>
-                <h2>LET'S MAKE YOUR FASHION BRAND SHINE</h2>
-              </div>
-              <div>
-                <a href="contact.html" class="contact-btn-large magnetic-btn">
-                  <span>GET IN TOUCH</span>
+              <div class="arch-rail-arc" aria-hidden="true">
+                <svg viewBox="0 0 220 220" fill="none">
+                  <circle cx="195" cy="25" r="170" stroke="rgba(17,17,20,0.12)" stroke-width="1" />
+                  <circle cx="195" cy="25" r="120" stroke="rgba(17,17,20,0.18)" stroke-width="1" stroke-dasharray="4 4" />
+                </svg>
+                <a href="work.html" class="arch-arc-arrow" aria-label="Explore disciplines">
                   <i class="ri-arrow-right-up-line"></i>
                 </a>
               </div>
+              <div class="arch-rail-secondary">
+                <span>CAMPAIGNS</span>
+                <span>DIGITAL</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Bottom Hairline Bar -->
+          <div class="arch-hero-bottom-left">
+            <a href="#who-we-are" class="arch-scroll-trigger">
+              <span>SCROLL DOWN</span>
+              <span class="arch-circle-btn"><i class="ri-arrow-down-line"></i></span>
+            </a>
+            <a href="about.html" class="arch-manifesto-pill">
+              <i class="ri-information-line"></i>
+              <span>studio manifesto</span>
+            </a>
+          </div>
+
+          <div class="arch-hero-bottom-right">
+            <span class="arch-connect-label">STAY CONNECTED</span>
+            <div class="arch-social-row">
+              <a href="contact.html" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="contact.html" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+              <a href="contact.html" aria-label="Twitter / X"><i class="ri-twitter-x-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: WHO WE ARE? (DARK 3-COLUMN GRID) -->
+      <section id="who-we-are" class="arch-section-dark">
+        <div class="arch-grid-3 arch-who-grid">
+          <div class="arch-cell arch-who-title reveal">
+            <h2>WHO WE ARE?</h2>
+            <a href="about.html" class="arch-inline-link">
+              <span>Explore</span>
+              <span class="arch-mini-circle"><i class="ri-arrow-right-up-line"></i></span>
+            </a>
+          </div>
+
+          <div class="arch-cell arch-who-copy reveal delay-1">
+            <span class="arch-micro-tag">/ABOUT</span>
+            <p>
+              We partner with avant-garde fashion houses to craft <strong>bespoke brand identities</strong>, runway campaigns, and high-converting digital flagships.
+            </p>
+          </div>
+
+          <div class="arch-cell arch-who-team reveal delay-2">
+            <a href="team.html" class="arch-team-strip">
+              <span class="arch-team-label">Our<br />team</span>
+              <div class="arch-avatar-stack">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop" alt="Creative Director" />
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="Art Director" />
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=200&auto=format&fit=crop" alt="Lead Strategist" />
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: SHOWCASE / BENTO TRIO (DARK 3-COLUMN GRID) -->
+      <section class="arch-section-dark">
+        <div class="arch-grid-3 arch-trio-grid">
+          <!-- Left: Dashed Circle Lookbook / Booking -->
+          <div class="arch-cell arch-trio-left reveal">
+            <div class="arch-dashed-circle">
+              <div class="arch-circle-icons">
+                <span><i class="ri-pantone-line"></i></span>
+                <span><i class="ri-camera-lens-line"></i></span>
+              </div>
+              <p>Explore our<br />lookbook.</p>
+              <a href="work.html" class="arch-outline-pill">
+                <span>Portfolio</span>
+                <span class="arch-mini-circle dark"><i class="ri-arrow-down-line"></i></span>
+              </a>
             </div>
           </div>
 
-          <footer class="sub-footer">
-            <div class="footer-left">
-              <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
-              <p>PARIS // MILAN // NEW YORK</p>
+          <!-- Center: Pill-shaped Campaign Media & Slider -->
+          <div class="arch-cell arch-trio-center reveal delay-1">
+            <div class="arch-capsule-stage">
+              <a href="work.html" class="arch-floating-explore">
+                <i class="ri-arrow-right-up-line"></i>
+                <span>explore</span>
+              </a>
+              <div class="arch-capsule-frame">
+                <img
+                  id="showcase-img"
+                  src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop"
+                  alt="Editorial campaign showcase"
+                />
+                <div class="arch-capsule-overlay">
+                  <a href="work.html" class="arch-play-btn" aria-label="View campaign">
+                    <i class="ri-play-fill"></i>
+                  </a>
+                  <span class="arch-capsule-tag" id="showcase-tag">WATCH FILM</span>
+                </div>
+              </div>
             </div>
 
-            <ul class="footer-links">
-              <li><a href="about.html">About</a></li>
-              <li><a href="work.html">Work</a></li>
-              <li><a href="team.html">Team</a></li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
-
-            <div>
-              <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
-                <span>BACK TO TOP</span>
-                <i class="ri-arrow-up-line"></i>
-              </button>
+            <div class="arch-trio-footer">
+              <p id="showcase-caption">
+                End-to-end creative direction from Paris atelier to global flagship.
+              </p>
+              <div class="arch-slider-arrows">
+                <button type="button" id="showcase-prev" class="arch-arrow-circle muted" aria-label="Previous campaign">
+                  <i class="ri-arrow-left-line"></i>
+                </button>
+                <button type="button" id="showcase-next" class="arch-arrow-circle active" aria-label="Next campaign">
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
             </div>
-          </footer>
+          </div>
+
+          <!-- Right: Circular Editorial Highlight -->
+          <div class="arch-cell arch-trio-right reveal delay-2">
+            <div class="arch-ring-photo">
+              <img
+                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=700&auto=format&fit=crop"
+                alt="Runway ready styling"
+              />
+            </div>
+            <div class="arch-trio-right-meta">
+              <h4>Runway Ready.</h4>
+              <a href="about.html" class="arch-inline-link">
+                <span>Choose <u>distinction</u></span>
+                <span class="arch-mini-circle"><i class="ri-arrow-right-up-line"></i></span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
+
+      <!-- SECTION 4: WHY CHOOSE ALVY? (LIGHT ARCHITECTURAL BENTO GRID) -->
+      <section class="arch-section-light">
+        <div class="arch-why-grid">
+          <!-- Left Tall Column (Spans 2 rows) -->
+          <div class="arch-why-tall reveal">
+            <div>
+              <h2>WHY<br />CHOOSE<br />ALVY?</h2>
+              <a href="#how-it-works" class="arch-inline-link dark">
+                <span><u>Read more</u></span>
+                <span class="arch-mini-circle dark"><i class="ri-arrow-down-line"></i></span>
+              </a>
+            </div>
+
+            <div class="arch-live-metric">
+              <div class="arch-metric-head">
+                <span>ACTIVE MAISONS</span>
+                <span class="arch-accent-tag">/NOW</span>
+              </div>
+              <div class="arch-metric-value-row">
+                <i class="ri-vip-crown-line"></i>
+                <svg class="arch-sparkline" viewBox="0 0 80 28" fill="none" aria-hidden="true">
+                  <polyline points="2,22 18,16 32,20 48,8 62,14 78,4" stroke="#f05454" stroke-width="1.5" fill="none" />
+                </svg>
+                <span class="arch-big-number counter-number" data-target="47" data-suffix="">0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top-Middle: Diverse Expertise Pie Chart -->
+          <div class="arch-why-cell arch-chart-cell reveal delay-1">
+            <h3>DIVERSE EXPERTISE.</h3>
+            <div class="arch-chart-wrap">
+              <svg class="arch-pie-svg" viewBox="0 0 220 180" fill="none" aria-label="Expertise breakdown: 65% Digital & Web, 20% Brand Identity, 15% Campaigns">
+                <!-- Outer circle -->
+                <circle cx="110" cy="95" r="64" stroke="#f05454" stroke-width="1" stroke-dasharray="3 2" />
+                <!-- Sector lines -->
+                <line x1="110" y1="95" x2="110" y2="31" stroke="#f05454" stroke-width="1" />
+                <line x1="110" y1="95" x2="54" y2="63" stroke="#f05454" stroke-width="1" />
+                <line x1="110" y1="95" x2="72" y2="147" stroke="#f05454" stroke-width="1" />
+              </svg>
+              <div class="arch-chart-label top-left">
+                <strong>15%</strong>
+                <span>RUNWAY FILMS</span>
+              </div>
+              <div class="arch-chart-label center-right">
+                <strong>65%</strong>
+                <span>DIGITAL FLAGSHIPS</span>
+              </div>
+              <div class="arch-chart-label bottom-left">
+                <strong>20%</strong>
+                <span>BRAND IDENTITY</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top-Right: Creative Directors Switcher -->
+          <div class="arch-why-cell arch-director-cell reveal delay-2">
+            <h3>CREATIVE<br />DIRECTORS.</h3>
+            <div class="arch-director-profile">
+              <div>
+                <strong id="director-name">Elena V.</strong>
+                <span id="director-exp">10 YEAR EXP.</span>
+              </div>
+              <img
+                id="director-avatar"
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop"
+                alt="Elena V. Creative Director"
+              />
+            </div>
+            <div class="arch-director-nav">
+              <button type="button" id="director-prev" aria-label="Previous director"><i class="ri-arrow-left-line"></i></button>
+              <button type="button" id="director-next" aria-label="Next director"><i class="ri-arrow-right-line"></i></button>
+            </div>
+          </div>
+
+          <!-- Bottom-Middle: Craft First Moody Photo Card -->
+          <div class="arch-why-cell arch-priority-cell reveal delay-1">
+            <img
+              src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1000&auto=format&fit=crop"
+              alt="Tailored atelier craftsmanship"
+            />
+            <div class="arch-priority-overlay">
+              <span class="arch-priority-pill">CRAFT FIRST</span>
+              <h4>Your brand heritage is our top priority.</h4>
+              <a href="about.html" class="arch-priority-link">
+                <span>READ MORE</span>
+                <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom-Right: 24/7 Availability & Contact CTA -->
+          <div class="arch-why-cell arch-availability-cell reveal delay-2">
+            <svg class="arch-map-contour" viewBox="0 0 360 260" fill="none" aria-hidden="true">
+              <path d="M40,40 C80,25 110,60 150,45 C190,30 220,75 265,65 C295,58 315,95 290,130 C265,165 280,205 235,220 C195,232 165,195 130,210 C95,225 60,185 45,145 C30,105 10,55 40,40 Z" stroke="rgba(18,18,20,0.08)" stroke-width="1.2" />
+              <path d="M90,75 C120,65 145,95 175,85 C205,75 225,110 210,140 C195,170 155,165 130,150 C105,135 65,85 90,75 Z" stroke="rgba(18,18,20,0.06)" stroke-width="1" stroke-dasharray="3 3" />
+            </svg>
+            <div class="arch-avail-head">
+              <strong>24/7</strong>
+              <span>GLOBAL STUDIO</span>
+            </div>
+            <div class="arch-avail-body">
+              <i class="ri-global-line"></i>
+              <p>Launching a<br />new season?</p>
+              <a href="contact.html" class="arch-coral-pill">
+                <span>CONTACT US</span>
+                <span class="dot"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: HOW IT WORKS (TALLER, INTERACTIVE DARK ARCHITECTURAL SECTION) -->
+      <section id="how-it-works" class="arch-section-dark arch-how-section">
+        <div class="arch-grid-3 arch-how-grid">
+          <div class="arch-cell arch-how-title reveal">
+            <div>
+              <h2>HOW IT<br />WORKS:</h2>
+              <p class="arch-how-desc">
+                From initial brand audit to global flagship launch in three structured phases.
+              </p>
+            </div>
+            <a href="work.html" class="arch-inline-link">
+              <span><u>Explore</u></span>
+              <span class="arch-mini-circle"><i class="ri-arrow-right-up-line"></i></span>
+            </a>
+          </div>
+
+          <div class="arch-cell arch-how-arch reveal delay-1">
+            <div class="arch-arch-frame">
+              <img
+                src="https://images.unsplash.com/photo-1483985988635-767283536140?q=80&w=900&auto=format&fit=crop"
+                alt="Editorial runway journey"
+              />
+              <svg class="arch-arch-curve" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <path d="M 18 270 C 68 110, 175 120, 275 215" stroke="rgba(255,255,255,0.72)" stroke-width="1.5" stroke-dasharray="4 5" />
+                <circle cx="18" cy="270" r="4.5" fill="#ffffff" />
+                <circle cx="152" cy="146" r="4.5" fill="#f05454" />
+                <circle cx="275" cy="215" r="4.5" fill="#ffffff" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="arch-cell arch-how-steps reveal delay-2">
+            <div class="arch-steps-ring">
+              <a href="contact.html" class="arch-ring-badge" aria-label="Start a project">
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+              <ol class="arch-step-list" id="how-steps-list">
+                <li class="muted" data-step="0">
+                  <span class="step-title"><i class="ri-search-eye-line"></i> 1. DISCOVER</span>
+                  <span class="step-sub">Brand Audit &amp; Strategy</span>
+                </li>
+                <li class="active" data-step="1">
+                  <span class="step-title"><i class="ri-compass-3-line"></i> 2. CREATE</span>
+                  <span class="step-sub">Craft Your Identity</span>
+                </li>
+                <li class="muted" data-step="2">
+                  <span class="step-title"><i class="ri-rocket-2-line"></i> 3. LAUNCH</span>
+                  <span class="step-sub">Global Flagship Rollout</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: TEAM MISSION & STAGGERED GALLERY -->
+      <section class="arch-section-dark arch-team-showcase">
+        <div class="arch-team-container">
+          <h2 class="arch-team-headline reveal">
+            WE&rsquo;RE A TEAM
+            <span class="arch-inline-badge blue" aria-hidden="true"><i class="ri-box-3-line"></i></span>
+            OF DESIGNERS, DEVELOPERS<br />
+            UNITED BY A MISSION: TO HELP BRANDS THRIVE<br />
+            IN THE
+            <span class="arch-inline-badge cursor" aria-hidden="true"><i class="ri-cursor-fill"></i></span>
+            DIGITAL WORLD
+          </h2>
+
+          <div class="arch-team-subrow reveal delay-1">
+            <h3>WE ARE CREATIVE<br />DIGITAL STUDIO</h3>
+            <p>
+              We are a full-service creative studio dedicated to building luxury and modern brands that thrive in the digital age. In a world where attention spans are short and competition is global, we help maisons cut through the noise with smart strategy, iconic design, and performance-driven campaigns.
+            </p>
+          </div>
+
+          <div class="arch-team-gallery reveal delay-2">
+            <div class="arch-team-photo tall">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop" alt="Designers collaborating at studio desk" loading="lazy" />
+            </div>
+            <div class="arch-team-photo short">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop" alt="Digital craft and development" loading="lazy" />
+            </div>
+            <div class="arch-team-photo tall">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop" alt="Creative strategy workshop" loading="lazy" />
+            </div>
+            <div class="arch-team-photo short">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" alt="Studio team discussion" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURAL MULTI-COLUMN FOOTER -->
+      <footer class="arch-footer">
+        <div class="arch-footer-grid">
+          <div class="arch-footer-cell arch-footer-brand">
+            <a href="index.html" class="logo" style="font-size: 1.6rem;">
+              ALVY
+            </a>
+            <p>
+              Editorial luxury &amp; modern digital craft for fashion houses, maisons, and visionary brands worldwide.
+            </p>
+            <span class="arch-micro-tag">EST. 2020 // PARIS • MILAN • NY</span>
+          </div>
+
+          <div class="arch-footer-cell">
+            <span class="arch-micro-tag">/NAVIGATION</span>
+            <ul class="arch-footer-nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="work.html">Selected Works</a></li>
+              <li><a href="about.html">Philosophy</a></li>
+              <li><a href="team.html">The Collective</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="arch-footer-cell">
+            <span class="arch-micro-tag">/STUDIOS</span>
+            <div class="arch-footer-studios">
+              <div>
+                <strong>Paris</strong>
+                <span>14 Rue du Faubourg Saint-Honoré</span>
+              </div>
+              <div>
+                <strong>New York</strong>
+                <span>450 W 14th St, Meatpacking</span>
+              </div>
+              <div>
+                <strong>Milan</strong>
+                <span>Via Brera 28, 20121</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="arch-footer-cell arch-footer-cta">
+            <span class="arch-micro-tag">/NEW PROJECT</span>
+            <h4>Have a season or flagship in mind?</h4>
+            <a href="mailto:hello@alvy-studio.com" class="arch-footer-mail">hello@alvy-studio.com</a>
+            <a href="contact.html" class="arch-coral-pill" style="align-self: flex-start;">
+              <span>GET IN TOUCH</span>
+              <span class="dot"></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="arch-footer-bottom">
+          <p>&copy; 2026 ALVY CREATIVE STUDIO. ALL RIGHTS RESERVED.</p>
+          <div class="arch-footer-socials">
+            <a href="contact.html" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="contact.html" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="contact.html" aria-label="Twitter X"><i class="ri-twitter-x-line"></i></a>
+            <a href="contact.html" aria-label="Behance"><i class="ri-behance-line"></i></a>
+          </div>
+          <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top of page">
+            <span>BACK TO TOP</span>
+            <i class="ri-arrow-up-line"></i>
+          </button>
+        </div>
+      </footer>
     </main>
 
     <!-- JavaScript Files -->
     <script src="js/main.js"></script>
     <script src="js/counters.js"></script>
+    <script>
+      // Interactive Showcase Carousel & Creative Directors Switcher
+      document.addEventListener('DOMContentLoaded', () => {
+        const slides = [
+          {
+            img: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop',
+            tag: 'WATCH CAMPAIGN',
+            caption: 'Editorial direction & digital craft from concept to runway.'
+          },
+          {
+            img: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1200&auto=format&fit=crop',
+            tag: 'A/W LOOKBOOK',
+            caption: 'Bespoke visual storytelling for Paris & Milan fashion houses.'
+          },
+          {
+            img: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200&auto=format&fit=crop',
+            tag: 'DIGITAL FLAGSHIP',
+            caption: 'High-conversion luxury e-commerce & immersive lookbooks.'
+          }
+        ];
+        let slideIdx = 0;
+        const imgEl = document.getElementById('showcase-img');
+        const tagEl = document.getElementById('showcase-tag');
+        const capEl = document.getElementById('showcase-caption');
+
+        const updateSlide = (idx) => {
+          slideIdx = (idx + slides.length) % slides.length;
+          if (imgEl) imgEl.src = slides[slideIdx].img;
+          if (tagEl) tagEl.textContent = slides[slideIdx].tag;
+          if (capEl) capEl.textContent = slides[slideIdx].caption;
+        };
+
+        document.getElementById('showcase-prev')?.addEventListener('click', () => updateSlide(slideIdx - 1));
+        document.getElementById('showcase-next')?.addEventListener('click', () => updateSlide(slideIdx + 1));
+
+        const directors = [
+          {
+            name: 'Elena V.',
+            exp: '10 YEAR EXP.',
+            avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop'
+          },
+          {
+            name: 'Marcus L.',
+            exp: '12 YEAR EXP.',
+            avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop'
+          },
+          {
+            name: 'Camille R.',
+            exp: '8 YEAR EXP.',
+            avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=300&auto=format&fit=crop'
+          }
+        ];
+        let dirIdx = 0;
+        const dName = document.getElementById('director-name');
+        const dExp = document.getElementById('director-exp');
+        const dImg = document.getElementById('director-avatar');
+
+        const updateDirector = (idx) => {
+          dirIdx = (idx + directors.length) % directors.length;
+          if (dName) dName.textContent = directors[dirIdx].name;
+          if (dExp) dExp.textContent = directors[dirIdx].exp;
+          if (dImg) {
+            dImg.src = directors[dirIdx].avatar;
+            dImg.alt = `${directors[dirIdx].name} Creative Director`;
+          }
+        };
+
+        document.getElementById('director-prev')?.addEventListener('click', () => updateDirector(dirIdx - 1));
+        document.getElementById('director-next')?.addEventListener('click', () => updateDirector(dirIdx + 1));
+
+        // Interactive How It Works steps
+        const stepItems = document.querySelectorAll('#how-steps-list li');
+        stepItems.forEach((item) => {
+          item.addEventListener('click', () => {
+            stepItems.forEach((el) => {
+              el.classList.remove('active');
+              el.classList.add('muted');
+            });
+            item.classList.add('active');
+            item.classList.remove('muted');
+          });
+        });
+      });
+    </script>
   </body>
 </html>
